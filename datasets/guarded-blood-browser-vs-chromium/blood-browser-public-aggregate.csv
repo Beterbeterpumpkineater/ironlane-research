@@ -1,0 +1,5 @@
+metric_id,article_measurement,unit,median,observed_min,observed_max,iqr_lower,iqr_upper,iqr_status
+guarded_elapsed,"Guarded Blood route, including guard",ms,64.153706,60.571593,66.325567,61.929757,65.897045,reported
+chromium_elapsed,Chromium reference,ms,341.912125,312.404850,382.120111,333.624005,356.600855,reported
+paired_elapsed_reduction,Within-pair elapsed reduction,ms,275.936472,247.630287,320.428346,,,not_reported
+paired_elapsed_ratio_chromium_over_guarded,Within-pair elapsed ratio,ratio,5.377678,4.810985,6.194021,5.167483,5.621608,reported
