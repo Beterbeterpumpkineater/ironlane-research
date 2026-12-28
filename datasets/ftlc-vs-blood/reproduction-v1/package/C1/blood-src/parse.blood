@@ -1,0 +1,56 @@
+namespace queue
+
+@derive(Copy)
+struct Job { start: u64, end: u64, iterations: u64, seed: u32 }
+
+fn id_byte(c: u8) -> bool {
+    (c >= 65 && c <= 90) || (c >= 97 && c <= 122) ||
+    (c >= 48 && c <= 57) || c == 95 || c == 45
+}
+
+fn number(data: [u8], mut pos: u64, limit: u64) -> u64 fails { std.Malformed } {
+    let begin = pos
+    let value = 0u64
+    while pos < data.len() && data[pos] >= 48 && data[pos] <= 57 {
+        // The previous value was at most UINT32_MAX, so this fits u64.
+        value = value * 10 + (data[pos] - 48).to_u64()
+        if value > limit { fail std.Malformed { at: pos } }
+        pos = pos + 1
+    }
+    if pos == begin { fail std.Malformed { at: pos } }
+    value
+}
+
+fn tab(data: [u8], mut pos: u64) fails { std.Malformed } {
+    if pos == data.len() || data[pos] != 9 { fail std.Malformed { at: pos } }
+    pos = pos + 1
+}
+
+fn parse(data: [u8]) -> Vec<Job> fails { std.Malformed } {
+    let jobs: Vec<Job> = Vec.new()
+    let ids: Set<str> = Set.new()
+    let pos = 0u64
+    let total = 0u64
+    while pos < data.len() {
+        let start = pos
+        while pos < data.len() && id_byte(data[pos]) { pos = pos + 1 }
+        let end = pos
+        if jobs.len() == 128 || end == start || end - start > 24 {
+            fail std.Malformed { at: start }
+        }
+        let id = std.text.from_utf8_slice(data[start..end])?
+        if !ids.insert(id) { fail std.Malformed { at: start } }
+        tab(data, mut pos)?
+        let iterations = number(data, mut pos, 2000000)?
+        total = total + iterations
+        if total > 20000000 { fail std.Malformed { at: pos } }
+        tab(data, mut pos)?
+        let seed = number(data, mut pos, 4294967295)?.to_u32()
+        if pos < data.len() {
+            if data[pos] != 10 { fail std.Malformed { at: pos } }
+            pos = pos + 1
+        }
+        jobs.push(Job { start, end, iterations, seed })
+    }
+    jobs
+}

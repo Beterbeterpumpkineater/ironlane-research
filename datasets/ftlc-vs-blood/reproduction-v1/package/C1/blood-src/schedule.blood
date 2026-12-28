@@ -1,0 +1,5 @@
+namespace queue
+
+fn schedule(jobs: [Job], threads: u64) -> Vec<u32> needs { std.tasks.Tasks } {
+    std.tasks.for_n_bounded(jobs.len(), threads) { i => compute(jobs[i]) }
+}

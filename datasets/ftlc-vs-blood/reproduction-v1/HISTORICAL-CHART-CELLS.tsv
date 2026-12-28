@@ -1,0 +1,57 @@
+group	condition	arm	n_primary	median_wall_ms	min_wall_ms	max_wall_ms	paired_median_arm_over_blood	historical_file	historical_file_sha256
+C1	1 requested worker	Blood	15	21.802708	21.712257	22.166946	1.000000	C1/historical/timed-observations.jsonl	c4565e19bae13e290bbaf08e2ac55ad3e9b48a009aff14055a707cdcf0c2eb2c
+C1	1 requested worker	FTLC	15	22.109418	21.990984	22.557624	1.013873	C1/historical/timed-observations.jsonl	c4565e19bae13e290bbaf08e2ac55ad3e9b48a009aff14055a707cdcf0c2eb2c
+C1	1 requested worker	GCC	15	22.645741	22.405387	23.190050	1.034177	C1/historical/timed-observations.jsonl	c4565e19bae13e290bbaf08e2ac55ad3e9b48a009aff14055a707cdcf0c2eb2c
+C1	1 requested worker	Clang	15	22.537316	22.431215	22.948804	1.035271	C1/historical/timed-observations.jsonl	c4565e19bae13e290bbaf08e2ac55ad3e9b48a009aff14055a707cdcf0c2eb2c
+C1	2 requested workers	Blood	15	11.358643	11.218037	11.801750	1.000000	C1/historical/timed-observations.jsonl	c4565e19bae13e290bbaf08e2ac55ad3e9b48a009aff14055a707cdcf0c2eb2c
+C1	2 requested workers	FTLC	15	11.472088	11.394491	12.122427	1.008551	C1/historical/timed-observations.jsonl	c4565e19bae13e290bbaf08e2ac55ad3e9b48a009aff14055a707cdcf0c2eb2c
+C1	2 requested workers	GCC	15	11.996238	11.829432	12.320560	1.054504	C1/historical/timed-observations.jsonl	c4565e19bae13e290bbaf08e2ac55ad3e9b48a009aff14055a707cdcf0c2eb2c
+C1	2 requested workers	Clang	15	11.914673	11.732108	12.148816	1.047460	C1/historical/timed-observations.jsonl	c4565e19bae13e290bbaf08e2ac55ad3e9b48a009aff14055a707cdcf0c2eb2c
+C1	4 requested workers	Blood	15	6.067384	5.966524	6.266161	1.000000	C1/historical/timed-observations.jsonl	c4565e19bae13e290bbaf08e2ac55ad3e9b48a009aff14055a707cdcf0c2eb2c
+C1	4 requested workers	FTLC	15	6.201318	6.048689	6.346892	1.017529	C1/historical/timed-observations.jsonl	c4565e19bae13e290bbaf08e2ac55ad3e9b48a009aff14055a707cdcf0c2eb2c
+C1	4 requested workers	GCC	15	6.599530	6.400184	6.785542	1.089193	C1/historical/timed-observations.jsonl	c4565e19bae13e290bbaf08e2ac55ad3e9b48a009aff14055a707cdcf0c2eb2c
+C1	4 requested workers	Clang	15	6.626351	6.453434	6.945604	1.086186	C1/historical/timed-observations.jsonl	c4565e19bae13e290bbaf08e2ac55ad3e9b48a009aff14055a707cdcf0c2eb2c
+C1	8 requested workers	Blood	15	4.039894	3.309754	5.192521	1.000000	C1/historical/timed-observations.jsonl	c4565e19bae13e290bbaf08e2ac55ad3e9b48a009aff14055a707cdcf0c2eb2c
+C1	8 requested workers	FTLC	15	3.964962	3.485066	4.171031	0.982540	C1/historical/timed-observations.jsonl	c4565e19bae13e290bbaf08e2ac55ad3e9b48a009aff14055a707cdcf0c2eb2c
+C1	8 requested workers	GCC	15	4.439249	3.895020	5.263996	1.086705	C1/historical/timed-observations.jsonl	c4565e19bae13e290bbaf08e2ac55ad3e9b48a009aff14055a707cdcf0c2eb2c
+C1	8 requested workers	Clang	15	4.435641	3.949593	4.765264	1.090887	C1/historical/timed-observations.jsonl	c4565e19bae13e290bbaf08e2ac55ad3e9b48a009aff14055a707cdcf0c2eb2c
+D1	100 rows	Blood	15	0.340263	0.293604	0.442987	1.000000	D1/historical/runtime-rows.jsonl	a37c3d25978cb1f3e5a8ad4bdcdbab8b47b32b5430784a2817ea3ce01ca12f84
+D1	100 rows	FTLC	15	0.758943	0.711334	0.952378	2.320261	D1/historical/runtime-rows.jsonl	a37c3d25978cb1f3e5a8ad4bdcdbab8b47b32b5430784a2817ea3ce01ca12f84
+D1	100 rows	GCC	15	1.060463	0.728927	1.470627	3.256959	D1/historical/runtime-rows.jsonl	a37c3d25978cb1f3e5a8ad4bdcdbab8b47b32b5430784a2817ea3ce01ca12f84
+D1	100 rows	Clang	15	1.152837	0.692477	1.743943	3.362388	D1/historical/runtime-rows.jsonl	a37c3d25978cb1f3e5a8ad4bdcdbab8b47b32b5430784a2817ea3ce01ca12f84
+D1	10,000 rows	Blood	15	0.695032	0.581278	0.789380	1.000000	D1/historical/runtime-rows.jsonl	a37c3d25978cb1f3e5a8ad4bdcdbab8b47b32b5430784a2817ea3ce01ca12f84
+D1	10,000 rows	FTLC	15	1.450218	1.391328	1.786374	2.311083	D1/historical/runtime-rows.jsonl	a37c3d25978cb1f3e5a8ad4bdcdbab8b47b32b5430784a2817ea3ce01ca12f84
+D1	10,000 rows	GCC	15	1.917000	1.427816	2.631018	2.661112	D1/historical/runtime-rows.jsonl	a37c3d25978cb1f3e5a8ad4bdcdbab8b47b32b5430784a2817ea3ce01ca12f84
+D1	10,000 rows	Clang	15	1.856105	1.509020	2.217477	2.718946	D1/historical/runtime-rows.jsonl	a37c3d25978cb1f3e5a8ad4bdcdbab8b47b32b5430784a2817ea3ce01ca12f84
+D1	100,000 rows	Blood	15	3.487906	3.279092	3.726116	1.000000	D1/historical/runtime-rows.jsonl	a37c3d25978cb1f3e5a8ad4bdcdbab8b47b32b5430784a2817ea3ce01ca12f84
+D1	100,000 rows	FTLC	15	8.124121	7.593839	9.356618	2.326710	D1/historical/runtime-rows.jsonl	a37c3d25978cb1f3e5a8ad4bdcdbab8b47b32b5430784a2817ea3ce01ca12f84
+D1	100,000 rows	GCC	15	9.372277	8.779358	10.229156	2.673256	D1/historical/runtime-rows.jsonl	a37c3d25978cb1f3e5a8ad4bdcdbab8b47b32b5430784a2817ea3ce01ca12f84
+D1	100,000 rows	Clang	15	10.375082	9.871651	12.589482	2.977727	D1/historical/runtime-rows.jsonl	a37c3d25978cb1f3e5a8ad4bdcdbab8b47b32b5430784a2817ea3ce01ca12f84
+G1	1,024 pixels	Blood	15	0.333066	0.279052	0.548747	1.000000	G1/historical/runtime-rows.jsonl	111a8a853b8792e78969dd734ebe4a61a7f53ed65b94a1d71a969f1b9460d0cf
+G1	1,024 pixels	FTLC	15	0.263693	0.181776	0.370807	0.815580	G1/historical/runtime-rows.jsonl	111a8a853b8792e78969dd734ebe4a61a7f53ed65b94a1d71a969f1b9460d0cf
+G1	1,024 pixels	GCC	15	0.628700	0.537595	1.343633	2.068364	G1/historical/runtime-rows.jsonl	111a8a853b8792e78969dd734ebe4a61a7f53ed65b94a1d71a969f1b9460d0cf
+G1	1,024 pixels	Clang	15	0.638277	0.537716	0.930285	1.951363	G1/historical/runtime-rows.jsonl	111a8a853b8792e78969dd734ebe4a61a7f53ed65b94a1d71a969f1b9460d0cf
+G1	65,536 pixels	Blood	15	0.684616	0.625563	1.017631	1.000000	G1/historical/runtime-rows.jsonl	111a8a853b8792e78969dd734ebe4a61a7f53ed65b94a1d71a969f1b9460d0cf
+G1	65,536 pixels	FTLC	15	0.573994	0.491006	0.660169	0.820999	G1/historical/runtime-rows.jsonl	111a8a853b8792e78969dd734ebe4a61a7f53ed65b94a1d71a969f1b9460d0cf
+G1	65,536 pixels	GCC	15	1.240817	1.142930	1.478220	1.792270	G1/historical/runtime-rows.jsonl	111a8a853b8792e78969dd734ebe4a61a7f53ed65b94a1d71a969f1b9460d0cf
+G1	65,536 pixels	Clang	15	1.146117	1.030115	1.915514	1.646701	G1/historical/runtime-rows.jsonl	111a8a853b8792e78969dd734ebe4a61a7f53ed65b94a1d71a969f1b9460d0cf
+G1	524,288 pixels	Blood	15	3.733271	3.586412	4.174363	1.000000	G1/historical/runtime-rows.jsonl	111a8a853b8792e78969dd734ebe4a61a7f53ed65b94a1d71a969f1b9460d0cf
+G1	524,288 pixels	FTLC	15	3.853251	3.569579	4.357883	1.012713	G1/historical/runtime-rows.jsonl	111a8a853b8792e78969dd734ebe4a61a7f53ed65b94a1d71a969f1b9460d0cf
+G1	524,288 pixels	GCC	15	5.990017	5.641441	6.222561	1.566966	G1/historical/runtime-rows.jsonl	111a8a853b8792e78969dd734ebe4a61a7f53ed65b94a1d71a969f1b9460d0cf
+G1	524,288 pixels	Clang	15	5.141478	4.580087	5.806688	1.376380	G1/historical/runtime-rows.jsonl	111a8a853b8792e78969dd734ebe4a61a7f53ed65b94a1d71a969f1b9460d0cf
+N1b	1 page, cold process	Blood	15	1.246518	1.160886	1.425848	1.000000	N1b/historical/timing-rows.jsonl	3974df60ee3797222edeb76f08f93562a6e3f01d56fb6ff9a8bc5aa381dd4de2
+N1b	1 page, cold process	FTLC	15	1.119157	0.935540	1.379389	0.918065	N1b/historical/timing-rows.jsonl	3974df60ee3797222edeb76f08f93562a6e3f01d56fb6ff9a8bc5aa381dd4de2
+N1b	1 page, cold process	GCC	15	1.737878	1.695779	2.340418	1.408927	N1b/historical/timing-rows.jsonl	3974df60ee3797222edeb76f08f93562a6e3f01d56fb6ff9a8bc5aa381dd4de2
+N1b	1 page, cold process	Clang	15	1.773936	1.685659	2.062322	1.454405	N1b/historical/timing-rows.jsonl	3974df60ee3797222edeb76f08f93562a6e3f01d56fb6ff9a8bc5aa381dd4de2
+N1b	1 page, resident second transaction	Blood	15	0.365692	0.249682	0.443269	1.000000	N1b/historical/timing-rows.jsonl	3974df60ee3797222edeb76f08f93562a6e3f01d56fb6ff9a8bc5aa381dd4de2
+N1b	1 page, resident second transaction	FTLC	15	0.268127	0.222331	0.445363	0.809333	N1b/historical/timing-rows.jsonl	3974df60ee3797222edeb76f08f93562a6e3f01d56fb6ff9a8bc5aa381dd4de2
+N1b	1 page, resident second transaction	GCC	15	0.282093	0.237900	0.506889	0.894747	N1b/historical/timing-rows.jsonl	3974df60ee3797222edeb76f08f93562a6e3f01d56fb6ff9a8bc5aa381dd4de2
+N1b	1 page, resident second transaction	Clang	15	0.358057	0.235916	0.730752	0.944866	N1b/historical/timing-rows.jsonl	3974df60ee3797222edeb76f08f93562a6e3f01d56fb6ff9a8bc5aa381dd4de2
+N1b	13 pages, cold process	Blood	15	1.780428	1.606189	2.469722	1.000000	N1b/historical/timing-rows.jsonl	3974df60ee3797222edeb76f08f93562a6e3f01d56fb6ff9a8bc5aa381dd4de2
+N1b	13 pages, cold process	FTLC	15	1.602662	1.476663	1.884916	0.919358	N1b/historical/timing-rows.jsonl	3974df60ee3797222edeb76f08f93562a6e3f01d56fb6ff9a8bc5aa381dd4de2
+N1b	13 pages, cold process	GCC	15	2.360837	2.181598	2.708554	1.323880	N1b/historical/timing-rows.jsonl	3974df60ee3797222edeb76f08f93562a6e3f01d56fb6ff9a8bc5aa381dd4de2
+N1b	13 pages, cold process	Clang	15	2.444073	2.274924	4.403310	1.326474	N1b/historical/timing-rows.jsonl	3974df60ee3797222edeb76f08f93562a6e3f01d56fb6ff9a8bc5aa381dd4de2
+N1b	13 pages, resident second transaction	Blood	15	0.926493	0.690005	1.431839	1.000000	N1b/historical/timing-rows.jsonl	3974df60ee3797222edeb76f08f93562a6e3f01d56fb6ff9a8bc5aa381dd4de2
+N1b	13 pages, resident second transaction	FTLC	15	0.752433	0.670147	1.164604	0.820749	N1b/historical/timing-rows.jsonl	3974df60ee3797222edeb76f08f93562a6e3f01d56fb6ff9a8bc5aa381dd4de2
+N1b	13 pages, resident second transaction	GCC	15	0.965486	0.812367	1.367006	1.033116	N1b/historical/timing-rows.jsonl	3974df60ee3797222edeb76f08f93562a6e3f01d56fb6ff9a8bc5aa381dd4de2
+N1b	13 pages, resident second transaction	Clang	15	0.943354	0.840550	1.560121	1.050878	N1b/historical/timing-rows.jsonl	3974df60ee3797222edeb76f08f93562a6e3f01d56fb6ff9a8bc5aa381dd4de2

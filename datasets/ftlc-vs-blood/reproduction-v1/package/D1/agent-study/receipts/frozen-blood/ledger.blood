@@ -1,0 +1,89 @@
+namespace ledger
+
+fn id_byte(c: u8) -> bool {
+    (c >= 65 && c <= 90) || (c >= 97 && c <= 122) ||
+    (c >= 48 && c <= 57) || c == 45 || c == 95
+}
+
+// A bare CR is never a terminator, even at EOF.
+fn end_line(s: str, mut pos: u64) -> bool {
+    if pos == s.len() { return true }
+    if s.byte(pos) == 13 { pos = pos + 1 }
+    if pos == s.len() || s.byte(pos) != 10 { return false }
+    pos = pos + 1
+    true
+}
+
+fn aggregate(s: str) -> Option<std.bytes.Bytes> {
+    let header = "id,amount_cents"
+    if !s.starts_with(header) { return .None }
+    let pos = header.len()
+    if !end_line(s, mut pos) { return .None }
+
+    let totals = Map.new<str, i64>()
+    let keys = Vec.new<str>()
+    let rows: u64 = 0
+    while pos < s.len() {
+        rows = rows + 1
+        if rows > 100000 { return .None }
+        let start = pos
+        while pos < s.len() && id_byte(s.byte(pos)) {
+            pos = pos + 1
+            if pos - start > 24 { return .None }
+        }
+        if pos == start || pos == s.len() || s.byte(pos) != 44 { return .None }
+        let key = s[start..pos].clone()
+        pos = pos + 1
+        let negative = pos < s.len() && s.byte(pos) == 45
+        if negative { pos = pos + 1 }
+        let digits = pos
+        let amount: i64 = 0
+        while pos < s.len() {
+            let c = s.byte(pos)
+            if c < 48 || c > 57 { break }
+            // The previous prefix is at most 10^9, so this fits in i64.
+            amount = amount * 10 + (c - 48).to_i64()
+            if amount > 1000000000 { return .None }
+            pos = pos + 1
+        }
+        if pos == digits || !end_line(s, mut pos) { return .None }
+        if negative { amount = -amount }
+        if totals.lookup(key) is .Some(old) {
+            amount = amount + old
+        } else {
+            keys.push(key.clone())
+        }
+        totals.insert(move key, amount)
+    }
+    keys.sort()
+    let out = std.bytes.Bytes.new()
+    out.push_str("id,total_cents\n")
+    for key in keys {
+        out.push_str(key)
+        out.push_byte(44)
+        let .Some(total) = totals.lookup(key) else { return .None }
+        out.push_i64(total)
+        out.push_byte(10)
+    }
+    .Some(move out)
+}
+
+fn run() -> u8 needs { std.sys.Stdio } fails { std.sys.IoError, std.Malformed } {
+    let input = std.bytes.Bytes.new()
+    while std.sys.Stdio.read_in(mut input)? > 0 {
+        if input.len() > 8388608 { return 2 }
+    }
+    let s = input.to_str()?
+    let .Some(output) = aggregate(s) else { return 2 }
+    std.sys.Stdio.write_out(output.view_of())?
+    0
+}
+
+pub fn main() -> u8 {
+    provide { std.sys.Host } {
+        try { run()? } catch {
+            std.sys.IoError { .. } => 2,
+            std.Malformed { .. } => 2,
+        }
+    }
+}

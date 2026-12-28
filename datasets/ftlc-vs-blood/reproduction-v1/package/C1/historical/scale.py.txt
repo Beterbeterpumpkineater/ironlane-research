@@ -1,0 +1,15 @@
+import sys,os,subprocess,statistics,time,random,json,hashlib
+r=random.Random(24130); rows=[(f'job{i:03}',150000,r.randrange(2**32)) for i in range(128)]; raw=''.join(f'{a}\t{n}\t{x}\n' for a,n,x in rows).encode()
+def calc(n,x):
+ for _ in range(n): x=(x*1664525+1013904223)&0xffffffff;x^=x>>13
+ return x
+expected=''.join(f'{a}\t{calc(n,x)}\n' for a,n,x in rows).encode(); allowed=sorted(os.sched_getaffinity(0)); selected=allowed[:8];os.sched_setaffinity(0,set(selected));names=['blood','cpp'];results=[]
+for n in [1,2,4,8]:
+ times={k:[] for k in names};
+ for i in range(15):
+  order=names.copy();r.shuffle(order)
+  for k in order:
+   t=time.perf_counter_ns();p=subprocess.run([f'/{k}',str(n)],input=raw,stdout=subprocess.PIPE,stderr=subprocess.PIPE,timeout=10,env={'PATH':'/usr/bin','HOME':'/tmp','LC_ALL':'C'});elapsed=(time.perf_counter_ns()-t)/1e6
+   assert p.returncode==0 and p.stdout==expected;times[k].append(elapsed)
+ results.append({'threads':n,'median_ms':{k:statistics.median(v) for k,v in times.items()},'p95_ms':{k:max(v) for k,v in times.items()},'samples':times});print(results[-1]['median_ms'],file=sys.stderr,flush=True)
+print(json.dumps({'cores':selected,'jobs':len(rows),'iterations':sum(n for _,n,_ in rows),'rounds':15,'input_hash':hashlib.sha256(raw).hexdigest(),'output_hash':hashlib.sha256(expected).hexdigest(),'rows':results},indent=2))

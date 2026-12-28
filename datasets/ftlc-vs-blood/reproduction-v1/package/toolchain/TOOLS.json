@@ -1,0 +1,30 @@
+{
+  "Blood": {
+    "sha256": "00ef5d447d5caaf6ee633e00cf645aeb4904c7fd9f0e381145721d99067bfc88",
+    "source": "https://github.com/anomalyco/blood",
+    "version": "0.0.22",
+    "official_asset_url": "https://github.com/anomalyco/blood/releases/download/v0.0.22/blood-0.0.22-linux-x86_64.tar.gz",
+    "archive_sha256": "f2189452575967f00d754e8a9c67dc6a915f9d8e8110b65514dcf52547e20b7b",
+    "archive_bytes": 132112845
+  },
+  "Clang": {
+    "sha256": "87964f20fc40e2d1caecb7ab43723892505e7b77f93a89e3ab4ddde153ad5e42",
+    "source": "https://llvm.org/",
+    "version": "23.1.7 (historical retained pre-environment record)"
+  },
+  "FTLC": {
+    "local_license_sha256": "c5bb7ace7bcf5b8c29c12907ddb747d1b1ca687f2c904df1a271a2310236ac9d",
+    "sha256": "7244508f1d3121e284c6c90a952976ba20c1e3168bf7337dc977af154bb9aa7c",
+    "source": "https://github.com/rysana-os/ftlc/tree/2233c5577e30965c7735b2ea15bb3e5c34c0a0a5",
+    "version": "0.4.24",
+    "official_asset_url": "https://github.com/rysana-os/ftlc/releases/download/0.4.24/ftlc-x64-linux",
+    "asset_bytes": 27301776,
+    "notice_url": "https://github.com/rysana-os/ftlc/releases/download/0.4.24/LICENSE",
+    "apache_notice_url": "https://github.com/rysana-os/ftlc/releases/download/0.4.24/apache-2.0.txt"
+  },
+  "GCC": {
+    "sha256": "bc6936283b79d2cc84f67b97f03b50d3e21b8a3b52bee1539cd9dcc603ccb1b5",
+    "source": "https://gcc.gnu.org/",
+    "version": "16.2.1 20261122 (historical retained pre-environment record)"
+  }
+}

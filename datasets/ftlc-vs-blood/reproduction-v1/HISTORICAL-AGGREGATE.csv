@@ -1,0 +1,15 @@
+condition,observations_per_arm,unit,blood_median,ftlc_median,gcc_median,clang_median
+C1 / 1 requested worker,15,ms,21.803,22.109,22.646,22.537
+C1 / 2 workers,15,ms,11.359,11.472,11.996,11.915
+C1 / 4 workers,15,ms,6.067,6.201,6.600,6.626
+C1 / 8 workers,15,ms,4.040,3.965,4.439,4.436
+D1 / 100 rows,15,ms,0.340,0.759,1.060,1.153
+"D1 / 10,000 rows",15,ms,0.695,1.450,1.917,1.856
+"D1 / 100,000 rows",15,ms,3.488,8.124,9.372,10.375
+"G1 / 1,024 pixels",15,ms,0.333,0.264,0.629,0.638
+"G1 / 65,536 pixels",15,ms,0.685,0.574,1.241,1.146
+"G1 / 524,288 pixels",15,ms,3.733,3.853,5.990,5.141
+"N1b / 1 page, cold process",15,ms,1.247,1.119,1.738,1.774
+"N1b / 1 page, resident second transaction",15,ms,0.366,0.268,0.282,0.358
+"N1b / 13 pages, cold process",15,ms,1.780,1.603,2.361,2.444
+"N1b / 13 pages, resident second transaction",15,ms,0.926,0.752,0.965,0.943

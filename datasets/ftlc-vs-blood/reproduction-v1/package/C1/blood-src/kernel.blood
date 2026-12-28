@@ -1,0 +1,11 @@
+namespace queue
+
+@overflow(wrap)
+fn compute(job: Job) -> u32 {
+    let x = job.seed
+    for i in 0..job.iterations {
+        x = x * 1664525 + 1013904223
+        x = x ^ (x >> 13)
+    }
+    x
+}

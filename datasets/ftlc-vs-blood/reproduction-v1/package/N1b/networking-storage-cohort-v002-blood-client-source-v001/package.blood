@@ -1,0 +1,7 @@
+Package {
+ name: "n1_native_candidate"
+ entry: "n1.main"
+ toolchain: "0.0.22"
+ caps: []
+ ffi: .Some {value:Ffi{symbols:["n1_*"],linux:Link{c_sources:["platform.c"]}}}
+}

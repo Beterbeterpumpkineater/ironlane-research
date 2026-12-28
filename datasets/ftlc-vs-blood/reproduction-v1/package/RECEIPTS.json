@@ -1,0 +1,88 @@
+{
+  "scope": "private release candidate; these are prior exact receipt digest references, not bundled raw receipts",
+  "cohorts": [
+    {
+      "cohort": "C1",
+      "source_members": 154,
+      "source_sha256": "35fe52ec9d326e8f87e535072891a1397f28d276a1c7944f065238ab234f9797",
+      "clean_receipt_members": 27,
+      "clean_receipt_sha256": "45f6f21e562f8c266297a64c4584f766991c8f40b1d0580a9e1669a7f70207c6",
+      "historical_final_sha256": "f2a3df4e3c04d58082f9686c15848b10065dc3152f40ef2b3c571e99537d3601",
+      "clean_observations": 252,
+      "frozen_fixture_records": 63,
+      "historical_primary_observations": 240,
+      "historical_warmup_receipts": 16,
+      "clean_result": "INDEPENDENTLY_ACCEPTED_SAME_HOST_UNTIMED",
+      "note": "Exact frozen originals and fresh historical-matching binary SHA.",
+      "actual_clean_projection": {
+        "count": 252,
+        "raw_observation_sha256": [
+          "83ae9f3595c99cbc75310ded1929e9d47cbbe6088d3516ec3f0a3552ff5201b2"
+        ]
+      }
+    },
+    {
+      "cohort": "D1",
+      "source_members": 29,
+      "source_sha256": "789bb795d41f4b53b619ce0aa5b60940ecba325a363cab0289f920e37ebe3983",
+      "clean_receipt_members": 31,
+      "clean_receipt_sha256": "c78a4e605ef2af068b9e7106d9d1018e2b53beff04c031ceee7a23f5cf6713f3",
+      "historical_final_sha256": "31ab3a2def4bba2cc4b8d306c59c28cd51ae7e5b97b7ba7a93c300caf6868431",
+      "clean_observations": 476,
+      "frozen_fixture_records": 119,
+      "historical_primary_observations": 180,
+      "historical_warmup_receipts": 12,
+      "clean_result": "INDEPENDENTLY_ACCEPTED_SAME_HOST_UNTIMED",
+      "note": "Exact frozen originals and fresh historical-matching binary SHA.",
+      "actual_clean_projection": {
+        "count": 476,
+        "raw_observation_sha256": [
+          "c8be50c89ab65ee5cf44a31500cf8cc6a2198611ebc735291f0a29b9ca8ef4cd"
+        ]
+      }
+    },
+    {
+      "cohort": "G1",
+      "source_members": 25,
+      "source_sha256": "dc29746e55565630eee38883a93efe8e0e9620e1ad433e08960b63c9300a1c87",
+      "clean_receipt_members": 101,
+      "clean_receipt_sha256": "d3e7f8023b2b7059b9d9ba9b8f98385320853d7c3e8329928b5277cabeb242c5",
+      "historical_final_sha256": "68e7c365f1fc951e8f69d94e44bd7ff69fcc3f3c4ab33a58197dddb0cff8210a",
+      "clean_observations": 132,
+      "frozen_fixture_records": 33,
+      "historical_primary_observations": 180,
+      "historical_warmup_receipts": 12,
+      "clean_result": "INDEPENDENTLY_ACCEPTED_SAME_HOST_UNTIMED",
+      "note": "Exact frozen originals and fresh historical-matching binary SHA.",
+      "actual_clean_projection": {
+        "count": 132,
+        "raw_observation_sha256": [
+          "1921a96edcb4f3a7e28aabe9cbfaac35b745f06ec7491cccd0af3a767a3f519e"
+        ]
+      }
+    },
+    {
+      "cohort": "N1b",
+      "source_members": 49,
+      "source_sha256": "fa967dff716ef7997a6cd9bd55ae02000b3af9de39041d4c754340fe8cb1fa5e",
+      "clean_receipt_members": 58,
+      "clean_receipt_sha256": "47f7cca0b9634bfaabb9931a409a5112c6137b42d05a06390ae8d4fa2d848161",
+      "historical_final_sha256": "7854de666c147eebb16a3bfa7398202d0cb4b3dc520e465c63632e3e46181a87",
+      "clean_observations": 176,
+      "frozen_fixture_records": 46,
+      "historical_primary_observations": 240,
+      "historical_warmup_receipts": 120,
+      "clean_result": "INDEPENDENTLY_ACCEPTED_SAME_HOST_UNTIMED",
+      "note": "Restricted 31 wire +13 normal negative cases per arm; fixture includes two excluded cases. Original strict HOLD preserved.",
+      "actual_clean_projection": {
+        "count": 176,
+        "raw_observation_sha256": [
+          "2ec364674818460c27e9d15efd2099efb7951a2722e75422cb84394b21dc2140",
+          "22e113c658c0474d4853e0dd3834f62b28c69909be3ebe7446112bd84e5382d9",
+          "11e26cf890c1178c797577cf4470471c73e51348e355ce035755840fb6a816d2",
+          "2503787482d80537f05be0e44db95343b99edfab03909eb4225e29a62e813b02"
+        ]
+      }
+    }
+  ]
+}

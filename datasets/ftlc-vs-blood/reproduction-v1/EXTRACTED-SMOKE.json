@@ -1,0 +1,60 @@
+{
+  "all_phase_exits_zero": true,
+  "all_phase_resource_faults_zero": true,
+  "archive_sha256": "96bdebddca277167f274c31b212d9278de7b9c702e4c76583b14c36854e8e80b",
+  "cohort_counts": [
+    {
+      "case_counts": {
+        "Q11": 4,
+        "Q40": 4
+      },
+      "cohort": "C1",
+      "fresh_binary_count": 4,
+      "raw_smoke_sha256": "29dc9e96c032a46b684a0916fa7ede4c7650cecc89cfd3c94d91449556c973a0",
+      "selected_correctness_rows": 8
+    },
+    {
+      "case_counts": {
+        "N17": 4,
+        "S": 4
+      },
+      "cohort": "D1",
+      "fresh_binary_count": 4,
+      "raw_smoke_sha256": "776001de3c59691e915a8cd9c72b61fb8c0fcdaa39917102d2e39d51cbd6571e",
+      "selected_correctness_rows": 8
+    },
+    {
+      "case_counts": {
+        "N03": 4,
+        "P09": 4
+      },
+      "cohort": "G1",
+      "fresh_binary_count": 4,
+      "raw_smoke_sha256": "c4b1da13bbf467b10367148448706dc192074ae27bafd5b019c162fa6fe47cda",
+      "selected_correctness_rows": 8
+    },
+    {
+      "case_counts": {
+        "bad-media": 4,
+        "single": 4,
+        "target-appearance": 4
+      },
+      "cohort": "N1b",
+      "fresh_binary_count": 4,
+      "raw_smoke_sha256": "be2a558e8ce80315a9d4343acdd405c4b88d6c0b6207f92c5f9ff658f75884a9",
+      "selected_correctness_rows": 12
+    }
+  ],
+  "cross_host": false,
+  "exact_original_members": 236,
+  "expanded_bytes": 4077516,
+  "fresh_builds": 16,
+  "full_archive_1036_rerun": false,
+  "phase_count": 10,
+  "rights": "CC BY 4.0 original derived metadata, Ironlane Systems; no third-party license extension",
+  "selected_observations": 36,
+  "source_final_manifest_sha256": "49983aa262b69cd835f68b67c01dff5ec1b7d1d7c6136bcb4e2a52a8c3ff2a4c",
+  "source_final_receipt_sha256": "f2cb2abc7e35880cbf812d8ffc6facbf22c489955dc6561c495fb6a9407f3c35",
+  "status": "PASS_SAME_HOST_FRESH_EXTRACTED_PACKAGE_SELECTED_UNTIMED_SMOKE_ONLY",
+  "timing": false
+}

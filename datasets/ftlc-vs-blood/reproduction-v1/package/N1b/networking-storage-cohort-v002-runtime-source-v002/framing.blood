@@ -1,0 +1,40 @@
+namespace n1
+// New original source, uncompiled. Caller supplies ONLY complete header bytes;
+// body remains opaque [u8] and is never passed to this UTF-8 conversion.
+pub fn header_length(raw:[u8])->Option<u64>{
+ if raw.len()<4||raw.len()>8192{return .None}
+ for x in raw{if x!=13&&x!=10&&(x<32||x>=127){return .None}}
+ let b=std.bytes.Bytes.new()
+ b.push_bytes(raw)
+ let s=b.to_str() catch{std.Malformed{..}=>return .None}
+ let .Ok(end)=try s.find("\r\n\r\n") else{return .None}
+ if end+4!=s.len(){return .None}
+ let lines=s[0..end].clone().split("\r\n")
+ if lines.len()!=4||lines[0]!="HTTP/1.1 200 OK"{return .None}
+ let length:Option<u64>=.None
+ let mime=false
+ let close=false
+ for i in 1..4{
+  let line=lines[i].clone()
+  let .Ok(pos)=try line.find(": ") else{return .None}
+  if pos==0{return .None}
+  let key=std.text.lower(line[0..pos].clone())
+  let val=line[pos+2..line.len()].clone()
+  if key=="content-length"{
+   if length.is_some()||val.len()==0||val.len()>5{return .None}
+   if val.len()>1&&val.byte(0)==48{return .None}
+   let n:u64=0
+   for j in 0..val.len(){let c=val.byte(j);if c<48||c>57{return .None};n=n*10+c.to_u64()-48}
+   if n>65536{return .None}
+   length=.Some(n)
+  }else if key=="content-type"{
+   if mime||val!="application/json"{return .None}
+   mime=true
+  }else if key=="connection"{
+   if close||val!="close"{return .None}
+   close=true
+  }else{return .None}
+ }
+ if !mime||!close{return .None}
+ length
+}

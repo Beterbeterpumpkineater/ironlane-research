@@ -1,0 +1,5 @@
+iproute2 7.3.0-1.1
+util-linux 2.42.4-1
+libbpf 1.8.0-1.1
+libelf 0.197-1
+libmnl 1.0.5-2.1

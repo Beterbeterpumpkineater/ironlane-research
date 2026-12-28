@@ -1,0 +1,455 @@
+{
+  "boundary": "Current selected Linux paths/packages checked against same-host replay; not full historical system image. Logical BLOOD_ROOT and FTLC_BIN replace private installation paths.",
+  "files": [
+    {
+      "path": "BLOOD_ROOT/blood",
+      "realpath": "BLOOD_ROOT/blood",
+      "bytes": 52042664,
+      "sha256": "00ef5d447d5caaf6ee633e00cf645aeb4904c7fd9f0e381145721d99067bfc88",
+      "owner": "pinned local tool"
+    },
+    {
+      "path": "FTLC_BIN",
+      "realpath": "FTLC_BIN",
+      "bytes": 27301776,
+      "sha256": "7244508f1d3121e284c6c90a952976ba20c1e3168bf7337dc977af154bb9aa7c",
+      "owner": "pinned local tool"
+    },
+    {
+      "path": "/usr/bin/as",
+      "realpath": "/usr/bin/as",
+      "bytes": 953448,
+      "sha256": "e6a1297b03cf3318b6a0f889bdecbdd9d41201fc888b11e05e8acd2f7aa145fd",
+      "owner": "binutils"
+    },
+    {
+      "path": "/usr/bin/bwrap",
+      "realpath": "/usr/bin/bwrap",
+      "bytes": 88560,
+      "sha256": "54e8408bd5b325c17926dd2c2420e6f28086286fd5bf99b397f9b681be3dada0",
+      "owner": "bubblewrap"
+    },
+    {
+      "path": "/usr/bin/clang++",
+      "realpath": "/usr/bin/clang-23",
+      "bytes": 125192,
+      "sha256": "87964f20fc40e2d1caecb7ab43723892505e7b77f93a89e3ab4ddde153ad5e42",
+      "owner": "clang"
+    },
+    {
+      "path": "/usr/bin/g++",
+      "realpath": "/usr/bin/g++",
+      "bytes": 2459240,
+      "sha256": "bc6936283b79d2cc84f67b97f03b50d3e21b8a3b52bee1539cd9dcc603ccb1b5",
+      "owner": "gcc"
+    },
+    {
+      "path": "/usr/bin/ld",
+      "realpath": "/usr/bin/ld",
+      "bytes": 1640488,
+      "sha256": "239eadb638b144619992d527efbd85cb545977807cee349606b8ade9bc0a47aa",
+      "owner": "binutils"
+    },
+    {
+      "path": "/usr/bin/ld.lld",
+      "realpath": "/usr/bin/lld",
+      "bytes": 15928,
+      "sha256": "a4ad9d2e687f16ff07647c8112d97fa50db2dab96c8ad46bc532137f9f557431",
+      "owner": "lld"
+    },
+    {
+      "path": "/usr/bin/ninja",
+      "realpath": "/usr/bin/ninja",
+      "bytes": 415928,
+      "sha256": "f1c4d25e6f5719c2596c5996c37e838f9d0460b93f4d34baa1a61d90eaee14a2",
+      "owner": "ninja"
+    },
+    {
+      "path": "/usr/bin/python3",
+      "realpath": "/usr/bin/python3.14",
+      "bytes": 6574008,
+      "sha256": "228662489e1ba20991bef0aadfd44595cfb7add66341343427f7728e98ced935",
+      "owner": "python"
+    },
+    {
+      "path": "/usr/lib/Scrt1.o",
+      "realpath": "/usr/lib/Scrt1.o",
+      "bytes": 2048,
+      "sha256": "fb7faeb874101c0cca32d57c4eff9cf4d1d8593f4140c18981358b78cb2054da",
+      "owner": "glibc"
+    },
+    {
+      "path": "/usr/lib/crt1.o",
+      "realpath": "/usr/lib/crt1.o",
+      "bytes": 2416,
+      "sha256": "51162a1049f07de557daae071f9d3025b81d007c021cd664df0127a1c48c1c3f",
+      "owner": "glibc"
+    },
+    {
+      "path": "/usr/lib/crti.o",
+      "realpath": "/usr/lib/crti.o",
+      "bytes": 1240,
+      "sha256": "caf7f0c99019735e97e9bfabf52c376e86e1ef92d1b53a63c36a5bc2688e8fcc",
+      "owner": "glibc"
+    },
+    {
+      "path": "/usr/lib/crtn.o",
+      "realpath": "/usr/lib/crtn.o",
+      "bytes": 808,
+      "sha256": "71236f0a232a3686adf2319f3ae172831e8fd8166b9f0764ed184bc4df11be3c",
+      "owner": "glibc"
+    },
+    {
+      "path": "/usr/lib/gcc/x86_64-pc-linux-gnu/16/cc1plus",
+      "realpath": "/usr/lib/gcc/x86_64-pc-linux-gnu/16/cc1plus",
+      "bytes": 53006440,
+      "sha256": "c89eff4c4ef1606b85a3e54d5829931be12d448a30172d7426d6a800cabd0114",
+      "owner": "gcc"
+    },
+    {
+      "path": "/usr/lib/gcc/x86_64-pc-linux-gnu/16/collect2",
+      "realpath": "/usr/lib/gcc/x86_64-pc-linux-gnu/16/collect2",
+      "bytes": 1477672,
+      "sha256": "8658873ad849b1352cde972715d5b3484fed0f31cfba632679d66d19ffca1856",
+      "owner": "gcc"
+    },
+    {
+      "path": "/usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbegin.o",
+      "realpath": "/usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbegin.o",
+      "bytes": 2512,
+      "sha256": "9ba3dd9b886e6280f5f573091040fe026cdb22bbe79b48697f932a0b3488b5f5",
+      "owner": "gcc"
+    },
+    {
+      "path": "/usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o",
+      "realpath": "/usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o",
+      "bytes": 2800,
+      "sha256": "31e1454c8bb5020942bfa708096d965088596a1227c29285660bb781cbcf8367",
+      "owner": "gcc"
+    },
+    {
+      "path": "/usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginT.o",
+      "realpath": "/usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginT.o",
+      "bytes": 3024,
+      "sha256": "4ff3c498e62ab751a05c4f89035c06b5da8cfac11202e879a61f3765cfd9a29d",
+      "owner": "gcc"
+    },
+    {
+      "path": "/usr/lib/gcc/x86_64-pc-linux-gnu/16/crtend.o",
+      "realpath": "/usr/lib/gcc/x86_64-pc-linux-gnu/16/crtend.o",
+      "bytes": 1168,
+      "sha256": "b3f20cbc3659d4f37f46480f8ff50f41b1be1112a522d40908a0103264e9b108",
+      "owner": "gcc"
+    },
+    {
+      "path": "/usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o",
+      "realpath": "/usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o",
+      "bytes": 1168,
+      "sha256": "b3f20cbc3659d4f37f46480f8ff50f41b1be1112a522d40908a0103264e9b108",
+      "owner": "gcc"
+    },
+    {
+      "path": "/usr/lib/gcc/x86_64-pc-linux-gnu/16/crtfastmath.o",
+      "realpath": "/usr/lib/gcc/x86_64-pc-linux-gnu/16/crtfastmath.o",
+      "bytes": 1496,
+      "sha256": "f8e5a185e5e7ee8f4925d660d58d258db645771721890e09c9d00aeb85daae86",
+      "owner": "gcc"
+    },
+    {
+      "path": "/usr/lib/gcc/x86_64-pc-linux-gnu/16/crtprec32.o",
+      "realpath": "/usr/lib/gcc/x86_64-pc-linux-gnu/16/crtprec32.o",
+      "bytes": 1488,
+      "sha256": "70f4d494a824e409cb75477c7703f184b883c3abcf05eb3771e4de77fc01aca5",
+      "owner": "gcc"
+    },
+    {
+      "path": "/usr/lib/gcc/x86_64-pc-linux-gnu/16/crtprec64.o",
+      "realpath": "/usr/lib/gcc/x86_64-pc-linux-gnu/16/crtprec64.o",
+      "bytes": 1496,
+      "sha256": "8402c01a5fdbd54ff79931ad048cd03eace713b91046a3b32f001be6e1fb5801",
+      "owner": "gcc"
+    },
+    {
+      "path": "/usr/lib/gcc/x86_64-pc-linux-gnu/16/crtprec80.o",
+      "realpath": "/usr/lib/gcc/x86_64-pc-linux-gnu/16/crtprec80.o",
+      "bytes": 1488,
+      "sha256": "cc9813bff1dab44c4ed361735653fd1683f2027735d827796736efbfdd78090a",
+      "owner": "gcc"
+    },
+    {
+      "path": "/usr/lib/libLLVM.so.23.1",
+      "realpath": "/usr/lib/libLLVM.so.23.1",
+      "bytes": 157313952,
+      "sha256": "3ab11127119687a42fe8826274a19501228dd7a8559b2be79ca68729d5b049eb",
+      "owner": "llvm-libs"
+    },
+    {
+      "path": "/usr/lib/libbfd-2.47.so",
+      "realpath": "/usr/lib/libbfd-2.47.so",
+      "bytes": 1495656,
+      "sha256": "ef328b33714bde3f819fa32d4d56fe613798cd479a1e61017532b31e23fa0269",
+      "owner": "binutils"
+    },
+    {
+      "path": "/usr/lib/libc.so",
+      "realpath": "/usr/lib/libc.so",
+      "bytes": 255,
+      "sha256": "362665345c2d0149815700776a1e3e1a7fff45ab16f32352dbe224c55d12c964",
+      "owner": "glibc"
+    },
+    {
+      "path": "/usr/lib/libc.so.6",
+      "realpath": "/usr/lib/libc.so.6",
+      "bytes": 2366880,
+      "sha256": "d8fd6c5b012c320d7e8f033d3b9bf829d36e3be5825f04c8dabc2346c8f06473",
+      "owner": "glibc"
+    },
+    {
+      "path": "/usr/lib/libcap.so.2",
+      "realpath": "/usr/lib/libcap.so.2.78",
+      "bytes": 55352,
+      "sha256": "a765c823425ceab77e7c8e2b9e70b0b9dc7844d8cc85bc4a7507e609634ab914",
+      "owner": "libcap"
+    },
+    {
+      "path": "/usr/lib/libclang-cpp.so.23.1",
+      "realpath": "/usr/lib/libclang-cpp.so.23.1",
+      "bytes": 67143720,
+      "sha256": "c6d97590c5c51a0e15287ef271fed2b529a6b87f70beb02fe6c2cf1c84592768",
+      "owner": "clang-libs"
+    },
+    {
+      "path": "/usr/lib/libctf.so.0",
+      "realpath": "/usr/lib/libctf.so.0.0.0",
+      "bytes": 305176,
+      "sha256": "56a2245ef80ab670bc13268a38e7920f46d021f92a029be1a4d7ed37d35bcd95",
+      "owner": "binutils"
+    },
+    {
+      "path": "/usr/lib/libdl.so.2",
+      "realpath": "/usr/lib/libdl.so.2",
+      "bytes": 14352,
+      "sha256": "fad057f5562e829bbddebff0469d9c8ed488c5bea49d9108ce0ac8df7acebec4",
+      "owner": "glibc"
+    },
+    {
+      "path": "/usr/lib/libedit.so.0",
+      "realpath": "/usr/lib/libedit.so.0.0.78",
+      "bytes": 292968,
+      "sha256": "3f20e9639630c0040b50f9476f23ccabd27cf2c3b18824b8321ba4d9cbba6cc0",
+      "owner": "libedit"
+    },
+    {
+      "path": "/usr/lib/libffi.so.8",
+      "realpath": "/usr/lib/libffi.so.8.5.3",
+      "bytes": 63792,
+      "sha256": "1ed609ad558efb5fb5b0998241fb9fac68c059679dd762bd2f73f2b59431fe94",
+      "owner": "libffi"
+    },
+    {
+      "path": "/usr/lib/libgcc_s.so.1",
+      "realpath": "/usr/lib/libgcc_s.so.1",
+      "bytes": 215280,
+      "sha256": "aec30f5688d1f7c7c2facd619614cd78c64b0b4fd7333b1028c40dcad0e36224",
+      "owner": "libgcc"
+    },
+    {
+      "path": "/usr/lib/libgmp.so.10",
+      "realpath": "/usr/lib/libgmp.so.10.5.0",
+      "bytes": 899712,
+      "sha256": "69be619014fdf981ed7d0e1148a9c2082f42531ec8736f543b3c8928e11133cf",
+      "owner": "gmp"
+    },
+    {
+      "path": "/usr/lib/libicudata.so.78",
+      "realpath": "/usr/lib/libicudata.so.78.3",
+      "bytes": 33112920,
+      "sha256": "d72003b08760852bee4c80cff32c1e6248ae6b1fda5bd313482733a4d5e70dc9",
+      "owner": "icu"
+    },
+    {
+      "path": "/usr/lib/libicuuc.so.78",
+      "realpath": "/usr/lib/libicuuc.so.78.3",
+      "bytes": 2451504,
+      "sha256": "874d8a44bf66f6a8c30c94d5e3f4f2f7fe1c4483ef0bc660a77d86d74bc9fd27",
+      "owner": "icu"
+    },
+    {
+      "path": "/usr/lib/libisl.so.23",
+      "realpath": "/usr/lib/libisl.so.23.5.0",
+      "bytes": 2480976,
+      "sha256": "f94dce0eae64cdcb1e2411d7010286557a7b09c61fdca70f02cf68cd9dce78ba",
+      "owner": "libisl"
+    },
+    {
+      "path": "/usr/lib/libjansson.so.4",
+      "realpath": "/usr/lib/libjansson.so.4.15.1",
+      "bytes": 112752,
+      "sha256": "33d00916cecd59125a610fd94eeb9c7c8f6d27340bd64190be6ae8f2ec2b5498",
+      "owner": "jansson"
+    },
+    {
+      "path": "/usr/lib/liblldCOFF.so.23.1",
+      "realpath": "/usr/lib/liblldCOFF.so.23.1",
+      "bytes": 1072168,
+      "sha256": "826bbc7e6194f4a2e972bba949bac4e2ab87a59d922068faef5e11ac4f9be3df",
+      "owner": "lld"
+    },
+    {
+      "path": "/usr/lib/liblldCommon.so.23.1",
+      "realpath": "/usr/lib/liblldCommon.so.23.1",
+      "bytes": 180328,
+      "sha256": "baf73ce3c57d1e4bca25a9cfd186d8b1edacfe6445e14bdf722790ae42eb9388",
+      "owner": "lld"
+    },
+    {
+      "path": "/usr/lib/liblldELF.so.23.1",
+      "realpath": "/usr/lib/liblldELF.so.23.1",
+      "bytes": 2749880,
+      "sha256": "bb69799ec7f0f1e7087c55ba18387616bdef12ee2c1a4a2ee1d196446ee521ea",
+      "owner": "lld"
+    },
+    {
+      "path": "/usr/lib/liblldMachO.so.23.1",
+      "realpath": "/usr/lib/liblldMachO.so.23.1",
+      "bytes": 1081032,
+      "sha256": "2597aa9e7ad7f7a52296b3d200c661f1659c9999b79146ce4ecc54b985053c5e",
+      "owner": "lld"
+    },
+    {
+      "path": "/usr/lib/liblldMinGW.so.23.1",
+      "realpath": "/usr/lib/liblldMinGW.so.23.1",
+      "bytes": 68408,
+      "sha256": "d6cb496a1ef4660563d2637696f8957f77fec6746756798d5962371d286f7df1",
+      "owner": "lld"
+    },
+    {
+      "path": "/usr/lib/liblldWasm.so.23.1",
+      "realpath": "/usr/lib/liblldWasm.so.23.1",
+      "bytes": 537480,
+      "sha256": "48fe2c32f23ace85176825759326c8fc07ee32b6493c57878a7ffedaf93f5e46",
+      "owner": "lld"
+    },
+    {
+      "path": "/usr/lib/libm.so",
+      "realpath": "/usr/lib/libm.so",
+      "bytes": 114,
+      "sha256": "258e8802b225f70a439bbe23d6ecd468a33ce8875a02a52846a7bb5d21ff34c3",
+      "owner": "glibc"
+    },
+    {
+      "path": "/usr/lib/libm.so.6",
+      "realpath": "/usr/lib/libm.so.6",
+      "bytes": 1083808,
+      "sha256": "3f8e6b51b408826f4c48e537e5fd5fe955bfc3a78905516994de0d8ff14f9ff9",
+      "owner": "glibc"
+    },
+    {
+      "path": "/usr/lib/libmpc.so.3",
+      "realpath": "/usr/lib/libmpc.so.3.4.1",
+      "bytes": 149368,
+      "sha256": "25db6be805e773f344be47469059a2354bb1824dca86d0e737fc16904d29827e",
+      "owner": "libmpc"
+    },
+    {
+      "path": "/usr/lib/libmpfr.so.6",
+      "realpath": "/usr/lib/libmpfr.so.6.2.2",
+      "bytes": 808512,
+      "sha256": "b84ee11ae1836f14d2f6e04ce0d22d6315a6d90726d4e0a94cd6088bd258ae99",
+      "owner": "mpfr"
+    },
+    {
+      "path": "/usr/lib/libncursesw.so.6",
+      "realpath": "/usr/lib/libncursesw.so.6.6",
+      "bytes": 543952,
+      "sha256": "0818af964c5e86421417a877e3b73266eb2dc5e0ce260f44962694c6f639fdc4",
+      "owner": "ncurses"
+    },
+    {
+      "path": "/usr/lib/libpthread.so.0",
+      "realpath": "/usr/lib/libpthread.so.0",
+      "bytes": 14360,
+      "sha256": "8b2e4326ad08ef6e1a7cee97a84248f8ce6df4d011619687fac791c77b6285c5",
+      "owner": "glibc"
+    },
+    {
+      "path": "/usr/lib/libsframe.so.3",
+      "realpath": "/usr/lib/libsframe.so.3.0.0",
+      "bytes": 47128,
+      "sha256": "569a3eb4ebd30d7cbbb9fa8de77e3cdabf61fcf56e175f1dbabd988583cf6b7d",
+      "owner": "binutils"
+    },
+    {
+      "path": "/usr/lib/libstdc++.so",
+      "realpath": "/usr/lib/libstdc++.so.6.0.36",
+      "bytes": 3292184,
+      "sha256": "06f67093a1a9cfbdf6a5c576949841d2488a1b05ca91c46ec3c9162f3c93b44f",
+      "owner": "libstdc++"
+    },
+    {
+      "path": "/usr/lib/libstdc++.so.6",
+      "realpath": "/usr/lib/libstdc++.so.6.0.36",
+      "bytes": 3292184,
+      "sha256": "06f67093a1a9cfbdf6a5c576949841d2488a1b05ca91c46ec3c9162f3c93b44f",
+      "owner": "libstdc++"
+    },
+    {
+      "path": "/usr/lib/libxml2.so.16",
+      "realpath": "/usr/lib/libxml2.so.16.1.4",
+      "bytes": 1600456,
+      "sha256": "03ad30e5ecd846339190dc0f874e1c0427650f8ba9578761eadc7e093bce067d",
+      "owner": "libxml2"
+    },
+    {
+      "path": "/usr/lib/libz.so.1",
+      "realpath": "/usr/lib/libz.so.1.3.1.zlib-ng",
+      "bytes": 166040,
+      "sha256": "b76716b97b93f31fa89b6aade8c04ba556d781fd97dfeb1f72140f28d307ddad",
+      "owner": "zlib-ng-compat"
+    },
+    {
+      "path": "/usr/lib/libzstd.so.1",
+      "realpath": "/usr/lib/libzstd.so.1.6.0",
+      "bytes": 882632,
+      "sha256": "c3210d445f533f812aafbcc62b4ece612555c9e63c2e210cef61527b5910cf11",
+      "owner": "zstd"
+    },
+    {
+      "path": "/usr/lib64/ld-linux-x86-64.so.2",
+      "realpath": "/usr/lib/ld-linux-x86-64.so.2",
+      "bytes": 287736,
+      "sha256": "ae71e46d2458d35a7e16c57296524796699def8fdcaba6d0c70dfe2065127c7f",
+      "owner": "glibc"
+    }
+  ],
+  "package_versions": {
+    "binutils": "binutils 2.47-4",
+    "bubblewrap": "bubblewrap 0.13.1-1.1",
+    "clang": "clang 23.1.7-4",
+    "gcc": "gcc 16.2.1+r501+g4c5507b1d4e9-2",
+    "lld": "lld 23.1.7-4",
+    "ninja": "ninja 1.13.2-3.1",
+    "python": "python 3.14.10-5",
+    "glibc": "glibc 2.44+r95+ga19add984c22-2",
+    "llvm-libs": "llvm-libs 23.1.7-4",
+    "libcap": "libcap 2.78-1.1",
+    "clang-libs": "clang-libs 23.1.7-4",
+    "libedit": "libedit 20260512_3.1-1.1",
+    "libffi": "libffi 3.8.3-1.1",
+    "libgcc": "libgcc 16.2.1+r501+g4c5507b1d4e9-2",
+    "gmp": "gmp 6.3.0-3.1",
+    "icu": "icu 78.3-1.1",
+    "libisl": "libisl 0.28-1.1",
+    "jansson": "jansson 2.15.1-1.1",
+    "libmpc": "libmpc 1.4.1-1.1",
+    "mpfr": "mpfr 4.2.2-1.1",
+    "ncurses": "ncurses 6.6-2.1",
+    "libstdc++": "libstdc++ 16.2.1+r501+g4c5507b1d4e9-2",
+    "libxml2": "libxml2 2.15.4-1.1",
+    "zlib-ng-compat": "zlib-ng-compat 2.3.3-4",
+    "zstd": "zstd 1.6.0-3",
+    "gcc-libs": "gcc-libs 16.2.1+r501+g4c5507b1d4e9-2",
+    "llvm": "llvm 23.1.7-4",
+    "linux-api-headers": "linux-api-headers 1:7.1-1"
+  }
+}
